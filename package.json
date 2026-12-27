@@ -1,0 +1,23 @@
+{
+  "name": "avalanche",
+  "version": "1.0.0",
+  "description": "A 2.5D story-driven action game vertical slice",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "phaser": "^3.87.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "@types/phaser": "^3.87.0"
+  }
+}

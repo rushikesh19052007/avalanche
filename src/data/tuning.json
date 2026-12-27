@@ -1,0 +1,32 @@
+{
+  "area": {
+    "width": 3200,
+    "height": 600
+  },
+  "layers": {
+    "background": {
+      "scrollSpeed": 0.2,
+      "colors": ["#1a1a2e", "#16213e", "#0f3460"]
+    },
+    "midground": {
+      "scrollSpeed": 0.5,
+      "colors": ["#e94560", "#c43b52"]
+    },
+    "foreground": {
+      "scrollSpeed": 0.8,
+      "colors": ["#00000080", "#2d2d2d80"]
+    }
+  },
+  "fog": {
+    "overlayColor": "#00000040",
+    "minAlpha": 0.3,
+    "maxAlpha": 0.7,
+    "fadeSpeed": 0.01
+  },
+  "lightFlicker": {
+    "baseIntensity": 0.8,
+    "minIntensity": 0.4,
+    "maxIntensity": 1.0,
+    "flickerSpeed": 15
+  }
+}
